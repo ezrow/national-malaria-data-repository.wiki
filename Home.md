@@ -38,14 +38,18 @@ An NMDR addresses this by:
 
 ## 📁 Explore the Annex Tools
 
-Visit the `/annex` folder of this repository to access:
+## 📁 Annex List
 
-| File | Purpose |
-|------|---------|
-| `Master Malaria Integrated Data_Repository.xlsx` | Full list of indicators, definitions, and disaggregations |
-| `Establishing an NMDR_ example templates.xlsx` | Roadmaps, costed workplans, module planning |
-| `National Data Repository (NDR) Self-Assessment Tool (v2).xlsx` | Evaluate NMDR system maturity |
-| `National Data Storage Assessment Tool WHO.xlsx` | Assess readiness and platform decisions |
+| Annex | Description |
+|-------|-------------|
+| **NMDR Indicator List** [Download](https://github.com/WorldHealthOrganization/national-malaria-data-repository/raw/main/Annex/NMDR_Indicator_List.xlsx)| Standardized metadata elements, indicators, disaggregations, and option sets across malaria program areas. |
+| **Establishing an NMDR-example templates** [Download](https://github.com/WorldHealthOrganization/national-malaria-data-repository/raw/main/Annex/Establishing_an_NMDR_example_templates.xlsx)| Costed Budget and Workplan Templates Editable workplan templates with cost bands, estimated days, and resource mapping. |
+| **Readiness & Self-Assessment Tools Tools** |
+| **National Data Storage Assessment Tool** [Download](https://github.com/WorldHealthOrganization/national-malaria-data-repository/raw/main/Annex/Readiness/National_Data_Storage_Assessment_Tool.xlsx)| The National Data Storage Assessment Tool self-assessment tool for pre-NMDR settings to define scope and feasibility |
+| **National Data Repository Self-Assessment Tool** [Download](https://github.com/WorldHealthOrganization/national-malaria-data-repository/raw/main/Annex/Readiness/National_Data_Repository_Self_Assessment_Tool.xlsx)| For existing NMDRs to evaluate performance, identify gaps and guide targeted improvement |
+| **NMDR Module List** [Download](https://github.com/WorldHealthOrganization/national-malaria-data-repository/raw/main/Annex/List_of_NMDR_Modules.xlsx)| Comprehensive listing of thematic modules, including routine and non-routine components. |
+
+---
 
 ---
 
